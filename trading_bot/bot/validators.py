@@ -4,7 +4,7 @@ from bot.logging_config import logger
 VALID_SIDES = {"BUY", "SELL"}
 VALID_TYPES = {"MARKET", "LIMIT", "STOP_MARKET"} 
 
-def validate_inputs(symbol: str, side: str, order_type: str, quantity: float, price: float, stop_price: float):
+def validate_inputs(symbol: str, side: str, order_type: str, quantity: float, price: float = None, stop_price: float = None):
     errors = []
 
     if not symbol or not symbol.isalnum():
